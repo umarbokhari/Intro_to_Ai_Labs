@@ -1,0 +1,196 @@
+{
+  "dataset": {
+    "nrows_loaded": 30000,
+    "after_dedup_dropna": 28652,
+    "after_length_filter": 17540,
+    "train_samples": 13414,
+    "val_samples": 3358,
+    "X_voc": 5128,
+    "y_voc": 957,
+    "max_text_len": 35,
+    "max_summary_len": 8,
+    "frac_text_covered": 0.630776211084741,
+    "frac_text_truncated": 0.369223788915259,
+    "frac_sum_covered": 0.9437386569872959,
+    "frac_sum_truncated": 0.056261343012704135,
+    "frac_both_kept": 0.6121736702498953
+  },
+  "main_model": {
+    "params": 4281277,
+    "epochs_run": 15,
+    "train_time_sec": 598.3106436,
+    "final_train_loss": 1.5515997409820557,
+    "final_val_loss": 1.6313902139663696,
+    "best_val_loss": 1.6313902139663696,
+    "final_train_acc": 0.7148168683052063,
+    "final_val_acc": 0.7132222056388855,
+    "bleu_train_1000": {
+      "n_samples": 1000,
+      "runtime_sec": 26.657875999999987,
+      "corpus_bleu_1": 0.1066204741971313,
+      "corpus_bleu_2": 0.04811190182104995,
+      "corpus_bleu_3": 0.019131527779139804,
+      "corpus_bleu_4": 0.008264232854660531,
+      "mean_sent_bleu_1": 0.09469896112648946,
+      "mean_sent_bleu_2": 0.05230665492487964,
+      "mean_sent_bleu_3": 0.034073140085688174,
+      "mean_sent_bleu_4": 0.028112422633841967
+    },
+    "bleu_val_1000": {
+      "n_samples": 1000,
+      "runtime_sec": 28.370029899999963,
+      "corpus_bleu_1": 0.0785328351305136,
+      "corpus_bleu_2": 0.023801167929071592,
+      "corpus_bleu_3": 0.007083040622511746,
+      "corpus_bleu_4": 2.715308699099999e-79,
+      "mean_sent_bleu_1": 0.07220040126584143,
+      "mean_sent_bleu_2": 0.0339365891802785,
+      "mean_sent_bleu_3": 0.024079379296785226,
+      "mean_sent_bleu_4": 0.020700185556068878
+    }
+  },
+  "exercise2_no_attention": {
+    "params": 3904957,
+    "epochs_run": 15,
+    "train_time_sec": 555.1674060999999,
+    "final_train_loss": 1.62997305393219,
+    "final_val_loss": 1.667432188987732,
+    "final_val_acc": 0.7104426026344299,
+    "bleu_val_200": {
+      "n_samples": 200,
+      "runtime_sec": 5.741925100000117,
+      "corpus_bleu_1": 0.049439978889160976,
+      "corpus_bleu_2": 0.011336292582851936,
+      "corpus_bleu_3": 1.1412832546126975e-104,
+      "corpus_bleu_4": 1.1451296102632218e-155,
+      "mean_sent_bleu_1": 0.06305619090870994,
+      "mean_sent_bleu_2": 0.02964944874905346,
+      "mean_sent_bleu_3": 0.020906146926355423,
+      "mean_sent_bleu_4": 0.01772767395099056
+    },
+    "samples_5": [
+      {
+        "review": "really care much flavor say lack flavor bought case bar also much taste",
+        "reference": "pop chips chili lime flavor",
+        "with_attn": "not good",
+        "without_attn": "great product"
+      },
+      {
+        "review": "cannot keep enough treats house glad discovered dog",
+        "reference": "dog loves chicken",
+        "with_attn": "my dogs love these",
+        "without_attn": "great product"
+      },
+      {
+        "review": "product good really pleased usual amazon arrived good timely fashion thank",
+        "reference": "organic brown rice",
+        "with_attn": "great product",
+        "without_attn": "great product"
+      },
+      {
+        "review": "ordered popcorn machine fundraiser use packets great tasting easy takes much ingredient add worked save order",
+        "reference": "great taste",
+        "with_attn": "great popcorn",
+        "without_attn": "great product"
+      },
+      {
+        "review": "almost blow pops less cents great children trip memory",
+        "reference": "who could say no to pop",
+        "with_attn": "great product",
+        "without_attn": "great product"
+      }
+    ]
+  },
+  "exercise3_1layer_encoder": {
+    "params": 3230653,
+    "epochs_run": 15,
+    "train_time_sec": 275.75722570000016,
+    "final_train_loss": 1.563433289527893,
+    "final_val_loss": 1.6280324459075928,
+    "final_val_acc": 0.7137184143066406,
+    "bleu_val_200": {
+      "n_samples": 200,
+      "runtime_sec": 2.8908731000001353,
+      "corpus_bleu_1": 0.08562778481107049,
+      "corpus_bleu_2": 0.03277891206708635,
+      "corpus_bleu_3": 0.018075160895939083,
+      "corpus_bleu_4": 5.314992640718955e-79,
+      "mean_sent_bleu_1": 0.08717436362746495,
+      "mean_sent_bleu_2": 0.041006785004636254,
+      "mean_sent_bleu_3": 0.03135653544750963,
+      "mean_sent_bleu_4": 0.02597357824672316
+    }
+  },
+  "home_assignment_decoding_200": {
+    "greedy": {
+      "n_samples": 200,
+      "runtime_sec": 6.180059699999674,
+      "corpus_bleu_1": 0.07542347560001321,
+      "corpus_bleu_2": 0.024322790361024537,
+      "corpus_bleu_3": 0.012120327235898775,
+      "corpus_bleu_4": 4.0471244316561894e-79,
+      "mean_sent_bleu_1": 0.07206242545118854,
+      "mean_sent_bleu_2": 0.034736478097660665,
+      "mean_sent_bleu_3": 0.025407966355755623,
+      "mean_sent_bleu_4": 0.02141547830817885
+    },
+    "beam3": {
+      "n_samples": 200,
+      "runtime_sec": 6.695081299999856,
+      "corpus_bleu_1": 0.08126306030853449,
+      "corpus_bleu_2": 0.04716614936753549,
+      "corpus_bleu_3": 0.030761572830837417,
+      "corpus_bleu_4": 0.018308514088810925,
+      "mean_sent_bleu_1": 0.07426273898788532,
+      "mean_sent_bleu_2": 0.0433520308094931,
+      "mean_sent_bleu_3": 0.032753938041439126,
+      "mean_sent_bleu_4": 0.027595243955220516
+    },
+    "beam5": {
+      "n_samples": 200,
+      "runtime_sec": 7.883459900000162,
+      "corpus_bleu_1": 0.08229371568162314,
+      "corpus_bleu_2": 0.04651331332791691,
+      "corpus_bleu_3": 0.03006169788212702,
+      "corpus_bleu_4": 0.017829789257282888,
+      "mean_sent_bleu_1": 0.07327906563716689,
+      "mean_sent_bleu_2": 0.042439581949138834,
+      "mean_sent_bleu_3": 0.03203305652871822,
+      "mean_sent_bleu_4": 0.027031104011488765
+    }
+  },
+  "exercise4_contradictions": [
+    {
+      "val_index": 34,
+      "sent_bleu4": 0.1495,
+      "shared_words": 1,
+      "review": "never tasted cajun coffee must taste like coffee beyond strong like shots espresso dark roast smells whole house like perfect ground taste bitter strong",
+      "reference": "coffee",
+      "predicted": "great coffee"
+    },
+    {
+      "val_index": 77,
+      "sent_bleu4": 0.1495,
+      "shared_words": 1,
+      "review": "wolfgang puck colombian coffee delicious find smooth flavorful dark roast lovely aroma yet without bitter acidic quality might leave unpleasant aftertaste bit expensive like cups think worth due convenience exceptional flavor definitely recommend coffee others",
+      "reference": "delicious coffee",
+      "predicted": "great coffee"
+    },
+    {
+      "val_index": 167,
+      "sent_bleu4": 0.0907,
+      "shared_words": 1,
+      "review": "product purchased soggy greasy like sun awhile also tasted like rotten meat product use best date package know old either recommend product",
+      "reference": "nasty can not",
+      "predicted": "not good"
+    },
+    {
+      "val_index": 159,
+      "sent_bleu4": 0.055,
+      "shared_words": 1,
+      "review": "excited try product reading good reviews really impressed son tried food consistency way thin son would hardly eat whole jar would recommend making baby food use gerber organic",
+      "reference": "not my favorite product",
+      "predicted": "not bad"
+    }
+  ]
+}
